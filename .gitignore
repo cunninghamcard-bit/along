@@ -1,0 +1,35 @@
+# Binaries
+/along
+/along-*
+
+# Go build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test / coverage
+*.test
+*.out
+coverage.out
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Release artifacts
+/dist/
+
+# Local app state
+.along/
+*.sock
